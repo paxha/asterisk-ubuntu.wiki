@@ -66,6 +66,10 @@ Install either the generic configuration files with reference documentation by t
 
 `sudo make samples`
 
+The last step is to install the Asterisk init script by typing:
+
+`sudo make config`
+
 
 
 
