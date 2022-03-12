@@ -2,7 +2,7 @@
 
 Before continuing with this tutorial, make sure you are logged in as a user with sudo privileges.
 
-`sudo apt update && sudo apt upgrade`
+```sudo apt update && sudo apt upgrade```
 
 `sudo apt install wget build-essential subversion`
 
