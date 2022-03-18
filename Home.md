@@ -46,21 +46,18 @@ Asterisk 19 on Ubuntu 22 | Ubuntu 21
 
 Delete comments on the following lines:
 
-`
 AST_USER="asterisk"
 
 AST_GROUP="asterisk"
-`
+
 
 `sudo nano /etc/asterisk/asterisk.conf`
 
 Delete comments on the following lines:
 
-`
 runuser = asterisk ; The user to run as.
 
 rungroup = asterisk ; The group to run as.
-`
 
 `sudo systemctl restart asterisk`
 
