@@ -61,6 +61,6 @@ rungroup = asterisk ; The group to run as.
 
 `sudo systemctl restart asterisk`
 
-`sudo systemctl status asterisk
+`sudo systemctl status asterisk`
 
 `sudo asterisk -rvv`
