@@ -48,6 +48,7 @@ Delete comments on the following lines:
 
 `
 AST_USER="asterisk"
+
 AST_GROUP="asterisk"
 `
 
@@ -57,6 +58,7 @@ Delete comments on the following lines:
 
 `
 runuser = asterisk ; The user to run as.
+
 rungroup = asterisk ; The group to run as.
 `
 
